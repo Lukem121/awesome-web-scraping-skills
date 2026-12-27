@@ -7,8 +7,8 @@ Skills for free, self-hosted scraping libraries. No API key needed.
 
 ## Official
 
-- [**scrapling-official**](https://github.com/D4Vinci/Scrapling/tree/main/agent-skill/Scrapling-Skill) by [Scrapling](https://github.com/D4Vinci/Scrapling) - Adaptive scraping framework with stealth fetching, Cloudflare Turnstile handling, spiders and CLI extraction.<br><sub>⭐ 110.6K (+704 this week) · ⬇ 8.9K · 🆓 Free · `Anti-bot` · `JS` · `Crawl`</sub>
-- [**api-anything**](https://github.com/goodnight000/api-anything/tree/main/skills/api-anything) by [API Anything](https://github.com/goodnight000/api-anything) - Get data from a website through its own requests, from a shared catalog of learned operations or by learning a missing one, and return it as JSON.<br><sub>⭐ 4.7K (+163 this week) · ⬇ 130 · 🆓 Free · `JSON`</sub>
+- [**scrapling-official**](https://github.com/D4Vinci/Scrapling/tree/main/agent-skill/Scrapling-Skill) by [Scrapling](https://github.com/D4Vinci/Scrapling) - Adaptive scraping framework with stealth fetching, Cloudflare Turnstile handling, spiders and CLI extraction.<br><sub>⭐ 110.7K (+708 this week) · ⬇ 8.9K · 🆓 Free · `Anti-bot` · `JS` · `Crawl`</sub>
+- [**api-anything**](https://github.com/goodnight000/api-anything/tree/main/skills/api-anything) by [API Anything](https://github.com/goodnight000/api-anything) - Get data from a website through its own requests, from a shared catalog of learned operations or by learning a missing one, and return it as JSON.<br><sub>⭐ 4.7K (+160 this week) · ⬇ 141 · 🆓 Free · `JSON`</sub>
 
 <details><summary>Install</summary>
 
@@ -21,7 +21,7 @@ npx skills add goodnight000/api-anything
 
 ## Community
 
-- [**scrapling**](https://github.com/tdimino/claude-code-minoan/tree/main/skills/research/scrapling) by [@tdimino](https://github.com/tdimino) - Local stealth scraping with Scrapling, with stealth and dynamic modes, a Cloudflare solver and CSS-targeted extraction.<br><sub>⭐ 42† · ⬇ 83 · 🆓 Free · `Anti-bot` · `JS`</sub>
+- [**scrapling**](https://github.com/tdimino/claude-code-minoan/tree/main/skills/research/scrapling) by [@tdimino](https://github.com/tdimino) - Local stealth scraping with Scrapling, with stealth and dynamic modes, a Cloudflare solver and CSS-targeted extraction.<br><sub>⭐ 42† · ⬇ 84 · 🆓 Free · `Anti-bot` · `JS`</sub>
 - [**crawl4ai**](https://github.com/brettdavies/crawl4ai-skill) by [@brettdavies](https://github.com/brettdavies) - Wraps the Crawl4AI CLI and Python SDK for JavaScript-heavy sites, reusable CSS extraction schemas and batch crawling.<br><sub>⭐ 50 · 🆓 Free · `JS` · `Crawl` · `JSON`</sub>
 
 <details><summary>Install</summary>
