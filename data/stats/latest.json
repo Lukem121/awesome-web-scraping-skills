@@ -1,38 +1,38 @@
 {
   "installs": {
     "aaaaqwq-web-scraping-automation": 583,
-    "api-anything": 141,
+    "api-anything": 144,
     "apify-actor-development": 11400,
     "apify-ultimate-scraper": 18000,
-    "brightdata-fetch": 564,
+    "brightdata-fetch": 566,
     "brightdata-scrape": 11500,
     "brightdata-search": 8100,
     "browserbase-skills": 6200,
     "diting-official": 2,
     "fetchx-build-crawler": 1,
     "firecrawl-build": 64800,
-    "firecrawl-crawl": 82500,
+    "firecrawl-crawl": 82600,
     "firecrawl-scrape": 85700,
     "igosuki-web-scraper": 57,
     "jamditis-web-scraping": 6600,
     "keenable-cli-skills": 4,
-    "microsoft-playwright-cli": 252500,
+    "microsoft-playwright-cli": 252900,
     "mindrally-scrapy": 2200,
     "mindrally-web-scraping": 4600,
-    "mvanhorn-scrape-creators": 592,
+    "mvanhorn-scrape-creators": 594,
     "redfox-china-social": 695,
     "scrapegraphai-just-scrape": 12,
     "scraperapi-skills": 150,
-    "scrapfly-scraper": 441,
-    "scrapling-official": 8900,
+    "scrapfly-scraper": 443,
+    "scrapling-official": 9000,
     "sickn33-web-scraper": 147,
     "soldfetch-ebay-data": 1,
     "starchild-web-crawler": 4000,
     "steel-skills": 1100,
     "suprsonic-web-data": 1,
     "tavily-crawl": 9800,
-    "tavily-search-extract": 45000,
-    "tdimino-scrapling": 84,
+    "tavily-search-extract": 45200,
+    "tdimino-scrapling": 86,
     "tinyfish-use-tinyfish": 4000,
     "tubeagentkit-youtube-transcript": 42,
     "vercel-agent-browser": 2300000,
@@ -54,13 +54,13 @@
     "ComposioHQ/awesome-claude-skills": {
       "archived": false,
       "pushed_at": "2026-09-18T07:16:11Z",
-      "stars": 82311
+      "stars": 82391
     },
     "D4Vinci/Scrapling": {
       "archived": false,
       "license": "BSD-3-Clause",
       "pushed_at": "2026-12-26T16:04:24Z",
-      "stars": 110711
+      "stars": 110843
     },
     "DNYoussef/context-cascade": {
       "archived": false,
@@ -77,7 +77,7 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-05T09:15:57Z",
-      "stars": 142
+      "stars": 144
     },
     "SearchApi/Agent-skills": {
       "archived": false,
@@ -94,7 +94,7 @@
     "aAAaqwq/AGI-Super-Team": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-25T13:03:32Z",
+      "pushed_at": "2026-12-28T10:18:27Z",
       "stars": 130
     },
     "al1enjesus/human-browser": {
@@ -103,13 +103,13 @@
     "apify/agent-skills": {
       "archived": false,
       "pushed_at": "2026-12-10T12:06:33Z",
-      "stars": 2557
+      "stars": 2558
     },
     "apify/awesome-skills": {
       "archived": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-27T08:49:27Z",
-      "stars": 322
+      "pushed_at": "2026-12-28T07:41:27Z",
+      "stars": 324
     },
     "brettdavies/crawl4ai-skill": {
       "archived": false,
@@ -126,13 +126,13 @@
     "browser-use/browser-use": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-26T16:58:17Z",
-      "stars": 124474
+      "pushed_at": "2026-12-28T11:26:04Z",
+      "stars": 124559
     },
     "browserbase/skills": {
       "archived": false,
       "pushed_at": "2026-12-18T18:13:23Z",
-      "stars": 3772
+      "stars": 3775
     },
     "browserwing/browserwing": {
       "archived": false,
@@ -155,19 +155,19 @@
     "everyinfra/everyinfra-agent-plugins": {
       "archived": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-27T08:07:15Z",
-      "stars": 2346
+      "pushed_at": "2026-12-28T11:58:11Z",
+      "stars": 2394
     },
     "firecrawl/cli": {
       "archived": false,
       "pushed_at": "2026-12-21T16:51:45Z",
-      "stars": 725
+      "stars": 727
     },
     "firecrawl/skills": {
       "archived": false,
       "license": "ISC",
-      "pushed_at": "2026-12-25T18:45:41Z",
-      "stars": 212
+      "pushed_at": "2026-12-28T05:11:15Z",
+      "stars": 216
     },
     "founden-bot/suprsonic-skills": {
       "archived": false,
@@ -178,15 +178,15 @@
     "goodnight000/api-anything": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-27T01:57:21Z",
-      "stars": 4731
+      "pushed_at": "2026-12-27T22:20:14Z",
+      "stars": 4758
     },
     "gooseworks-ai/goose-skills": {
       "stars": 1069
     },
     "hasdata/agent-skills": {
       "archived": false,
-      "pushed_at": "2026-05-13T07:29:26Z",
+      "pushed_at": "2026-12-28T12:00:34Z",
       "stars": 15
     },
     "igosuki/claude-skills": {
@@ -198,12 +198,12 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-09T20:45:45Z",
-      "stars": 494
+      "stars": 495
     },
     "jcaiagent7143-ui/linkdigest-mcp": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-25T09:10:02Z",
+      "pushed_at": "2026-12-28T13:42:52Z",
       "stars": 6
     },
     "jmagly/ai-writing-guide": {
@@ -220,14 +220,14 @@
     "keenableai/keenable-cli": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-24T05:51:56Z",
-      "stars": 13
+      "pushed_at": "2026-12-28T14:01:40Z",
+      "stars": 14
     },
     "lackeyjb/playwright-skill": {
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-01T07:51:29Z",
-      "stars": 3384
+      "stars": 3387
     },
     "liangdabiao/amazon-sorftime-research-MCP-skill": {
       "stars": 215
@@ -235,8 +235,8 @@
     "microsoft/playwright-cli": {
       "archived": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-21T14:50:26Z",
-      "stars": 16238
+      "pushed_at": "2026-12-28T09:29:21Z",
+      "stars": 16253
     },
     "mindrally/skills": {
       "archived": false,
@@ -247,8 +247,8 @@
     "mvanhorn/printing-press-library": {
       "archived": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-27T10:09:50Z",
-      "stars": 2212
+      "pushed_at": "2026-12-28T09:58:29Z",
+      "stars": 2214
     },
     "oxylabs/agent-skills": {
       "archived": false,
@@ -270,7 +270,7 @@
     "redfox-data/redfox-community": {
       "archived": false,
       "pushed_at": "2026-11-24T07:29:18Z",
-      "stars": 486
+      "stars": 489
     },
     "scrapegraphai/just-scrape": {
       "archived": false,
@@ -299,8 +299,8 @@
     "sickn33/agentic-awesome-skills": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-27T00:40:58Z",
-      "stars": 55305
+      "pushed_at": "2026-12-28T10:02:03Z",
+      "stars": 55649
     },
     "starchild-ai-agent/official-skills": {
       "archived": false,
@@ -328,7 +328,7 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-22T15:23:35Z",
-      "stars": 2376
+      "stars": 2377
     },
     "tubeagentkit/youtube-transcript-skills": {
       "archived": false,
@@ -339,8 +339,8 @@
     "vercel-labs/agent-browser": {
       "archived": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-26T11:19:31Z",
-      "stars": 56895
+      "pushed_at": "2026-12-28T07:54:20Z",
+      "stars": 56965
     },
     "xcrawl-api/xcrawl-skills": {
       "archived": false,
@@ -350,14 +350,14 @@
     "xfeedapi/xfeedapi-mcp": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-25T08:33:27Z",
+      "pushed_at": "2026-12-28T01:23:49Z",
       "stars": 0
     },
     "yinnho/diting": {
       "archived": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-27T11:33:30Z",
-      "stars": 28
+      "pushed_at": "2026-12-28T12:45:46Z",
+      "stars": 29
     },
     "zytelabs/claude-webscraping-skills": {
       "archived": false,
@@ -366,5 +366,5 @@
       "stars": 6
     }
   },
-  "updated": "2026-12-27"
+  "updated": "2026-12-28"
 }
